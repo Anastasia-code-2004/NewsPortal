@@ -1,0 +1,65 @@
+﻿@model IEnumerable<NewsPortal.Domain.Entities.News>
+
+@{
+    ViewData["Title"] = Localizer["NewsList"];
+    var currentCulture = CultureInfo.CurrentCulture.Name;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>@Localizer["NewsList"]</h2>
+        <a asp-action="Create" class="btn btn-success">
+            <i class="bi bi-plus-lg"></i> @Localizer["AddNews"]
+        </a>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            @Localizer["NoNews"]
+        </div>
+    }
+    else
+    {
+        <div class="row row-cols-1 g-4">
+            @foreach (var news in Model)
+            {
+                var title = currentCulture.StartsWith("ru") ? news.TitleRu : news.TitleEn;
+                var subtitle = currentCulture.StartsWith("ru") ? news.SubtitleRu : news.SubtitleEn;
+
+                <div class="col">
+                    <div class="card shadow-sm border-0">
+                        <div class="row g-0">
+                            <div class="col-md-4">
+                                <img src="@news.ImagePath" class="img-fluid rounded-start" alt="@title">
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h5 class="card-title">@title</h5>
+                                    <p class="card-text text-muted">@subtitle</p>
+                                    <p class="card-text">
+                                        <small class="text-muted">
+                                            @news.DateTime.ToString("g")
+                                        </small>
+                                    </p>
+
+                                    <div class="d-flex gap-2">
+                                        <a asp-action="Edit" asp-route-id="@news.Id" class="btn btn-sm btn-warning">
+                                            <i class="bi bi-pencil"></i> @Localizer["EditNews"]
+                                        </a>
+                                        <form asp-action="Delete" asp-route-id="@news.Id" method="post" class="d-inline">
+                                            <button type="submit" class="btn btn-sm btn-danger"
+                                                    onclick="return confirm('@Localizer["ConfirmDelete"]');">
+                                                <i class="bi bi-trash"></i> @Localizer["Delete"]
+                                            </button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

@@ -1,0 +1,14 @@
+﻿@model NewsPortal.Web.Models.NewsEditViewModel
+@{
+    ViewData["Title"] = Localizer["EditNews"];
+}
+
+<div class="container mt-4">
+    <h2>@Localizer["EditNews"]</h2>
+
+    <form asp-action="Edit" method="post" enctype="multipart/form-data">
+        <input type="hidden" asp-for="Id" />
+        <partial name="_NewsFormPartial" model="Model" />
+        <button type="submit" class="btn btn-primary">@Localizer["Update"]</button>
+    </form>
+</div>

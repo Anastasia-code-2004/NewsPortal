@@ -1,0 +1,56 @@
+﻿@model NewsPortal.Web.Models.NewsEditViewModel
+
+<div class="d-flex justify-content-end mb-4">
+    <a asp-controller="AdminNews" asp-action="Index" class="btn btn-outline-secondary">
+        <i class="bi bi-arrow-left"></i> @Localizer["BackToList"]
+    </a>
+</div>
+
+<div class="mb-3">
+    <label class="form-label">@Localizer["TitleRu"]</label>
+    <input asp-for="TitleRu" class="form-control" />
+    <span asp-validation-for="TitleRu" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label class="form-label">@Localizer["TitleEn"]</label>
+    <input asp-for="TitleEn" class="form-control" />
+    <span asp-validation-for="TitleEn" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label class="form-label">@Localizer["SubtitleRu"]</label>
+    <input asp-for="SubtitleRu" class="form-control" />
+    <span asp-validation-for="SubtitleRu" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label class="form-label">@Localizer["SubtitleEn"]</label>
+    <input asp-for="SubtitleEn" class="form-control" />
+    <span asp-validation-for="SubtitleEn" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label class="form-label">@Localizer["TextRu"]</label>
+    <textarea asp-for="TextRu" class="form-control"></textarea>
+    <span asp-validation-for="TextRu" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label class="form-label">@Localizer["TextEn"]</label>
+    <textarea asp-for="TextEn" class="form-control"></textarea>
+    <span asp-validation-for="TextEn" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label class="form-label">@Localizer["Image"]</label>
+    <input asp-for="Image" type="file" class="form-control" />
+    <span asp-validation-for="Image" class="text-danger"></span>
+
+    @if (!string.IsNullOrEmpty(Model.ExistingImagePath))
+    {
+        <div class="mt-2">
+            <img src="@Model.ExistingImagePath" alt="@Localizer["CurrentImage"]" class="img-thumbnail" style="max-width: 200px;" />
+        </div>
+    }
+</div>

@@ -1,0 +1,11 @@
+C:\Users\naaan\source\Pras\NewsPortal.Domain\bin\Debug\net8.0\NewsPortal.Domain.deps.json
+C:\Users\naaan\source\Pras\NewsPortal.Domain\bin\Debug\net8.0\NewsPortal.Domain.dll
+C:\Users\naaan\source\Pras\NewsPortal.Domain\bin\Debug\net8.0\NewsPortal.Domain.pdb
+C:\Users\naaan\source\Pras\NewsPortal.Domain\obj\Debug\net8.0\NewsPortal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\naaan\source\Pras\NewsPortal.Domain\obj\Debug\net8.0\NewsPortal.Domain.AssemblyInfoInputs.cache
+C:\Users\naaan\source\Pras\NewsPortal.Domain\obj\Debug\net8.0\NewsPortal.Domain.AssemblyInfo.cs
+C:\Users\naaan\source\Pras\NewsPortal.Domain\obj\Debug\net8.0\NewsPortal.Domain.csproj.CoreCompileInputs.cache
+C:\Users\naaan\source\Pras\NewsPortal.Domain\obj\Debug\net8.0\NewsPortal.Domain.dll
+C:\Users\naaan\source\Pras\NewsPortal.Domain\obj\Debug\net8.0\refint\NewsPortal.Domain.dll
+C:\Users\naaan\source\Pras\NewsPortal.Domain\obj\Debug\net8.0\NewsPortal.Domain.pdb
+C:\Users\naaan\source\Pras\NewsPortal.Domain\obj\Debug\net8.0\ref\NewsPortal.Domain.dll

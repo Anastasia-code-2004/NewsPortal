@@ -1,0 +1,36 @@
+﻿@model NewsPortal.Domain.Entities.News
+
+@{
+    var currentCulture = CultureInfo.CurrentCulture.Name; // "ru" или "en"
+    ViewData["Title"] = currentCulture == "ru" ? Model.TitleRu : Model.TitleEn;
+}
+
+<div class="container my-5">
+    <!-- Заголовок -->
+    <h1 class="mb-3">
+        @(currentCulture == "ru" ? Model.TitleRu : Model.TitleEn)
+    </h1>
+
+    <!-- Подзаголовок -->
+    <h4 class="text-muted mb-4">
+        @(currentCulture == "ru" ? Model.SubtitleRu : Model.SubtitleEn)
+    </h4>
+
+    <!-- Дата публикации -->
+    <p class="text-secondary">
+        <i class="bi bi-calendar-event"></i>
+        @Model.DateTime.ToString("dd.MM.yyyy HH:mm")
+    </p>
+
+    <!-- Картинка -->
+    <div class="mb-4">
+        <img src="@Model.ImagePath" alt="news image" class="img-fluid rounded shadow-sm" style="max-height: 400px; object-fit: cover;">
+    </div>
+
+    <!-- Основной текст -->
+    <div class="news-content">
+        <p style="white-space: pre-line;">
+            @(currentCulture == "ru" ? Model.TextRu : Model.TextEn)
+        </p>
+    </div>
+</div>

@@ -1,0 +1,26 @@
+﻿@model IEnumerable<NewsPortal.Domain.Entities.News>
+
+@{
+    ViewData["Title"] = Localizer["AllNews"];
+}
+
+<div class="container my-5">
+    <h1 class="text-center mb-4">@Localizer["AllNews"]</h1>
+
+    <!-- Контейнер для карточек -->
+    <div id="news-container" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" data-take="6">
+        <partial name="_NewsListPartial" model="Model" />
+    </div>
+
+    <!-- Индикатор загрузки -->
+    <div id="loader" class="text-center my-4 d-none">
+        <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">@Localizer["Loading"]</span>
+        </div>
+    </div>
+</div>
+<div id="sentinel" class="my-5"></div>
+
+@section Scripts {
+    <script src="~/js/news-loadmore.js"></script>
+}

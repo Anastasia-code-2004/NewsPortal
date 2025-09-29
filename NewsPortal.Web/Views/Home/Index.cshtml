@@ -1,0 +1,20 @@
+﻿@model IEnumerable<NewsPortal.Domain.Entities.News>
+
+@{
+    ViewData["Title"] = Localizer["HomePage"];
+}
+
+<div class="container my-5">
+    <h1 class="text-center mb-4">@Localizer["LatestNews"]</h1>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <partial name="_NewsListPartial" model="Model" />
+    </div>
+
+    <!-- Кнопка на все новости -->
+    <div class="text-center mt-5">
+        <a asp-controller="News" asp-action="Index" class="btn btn-lg btn-outline-primary">
+            @Localizer["AllNews"]
+        </a>
+    </div>
+</div>

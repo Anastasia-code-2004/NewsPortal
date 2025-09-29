@@ -1,0 +1,17 @@
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\bin\Debug\net8.0\NewsPortal.Infrastructure.deps.json
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\bin\Debug\net8.0\NewsPortal.Infrastructure.dll
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\bin\Debug\net8.0\NewsPortal.Infrastructure.pdb
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\bin\Debug\net8.0\NewsPortal.Domain.dll
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\bin\Debug\net8.0\NewsPortal.Domain.pdb
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\obj\Debug\net8.0\NewsPortal.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\obj\Debug\net8.0\NewsPortal.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\obj\Debug\net8.0\NewsPortal.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\obj\Debug\net8.0\NewsPortal.Infrastructure.AssemblyInfo.cs
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\obj\Debug\net8.0\NewsPortal.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\obj\Debug\net8.0\NewsPort.B5EDAE8C.Up2Date
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\obj\Debug\net8.0\NewsPortal.Infrastructure.dll
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\obj\Debug\net8.0\refint\NewsPortal.Infrastructure.dll
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\obj\Debug\net8.0\NewsPortal.Infrastructure.pdb
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\obj\Debug\net8.0\ref\NewsPortal.Infrastructure.dll
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\bin\Debug\net8.0\NewsPortal.Infrastructure.runtimeconfig.json
+C:\Users\naaan\source\Pras\NewsPortal.Infrastructure\obj\Debug\net8.0\NewsPortal.Infrastructure.genruntimeconfig.cache
